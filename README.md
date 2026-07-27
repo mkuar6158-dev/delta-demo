@@ -8,4 +8,13 @@ Shradha Khapra
 Delta Student 
 
 # focus
-focus on studies 
+focus on studies gi
+
+# read
+improve vocabulary 
+
+# calculation 
+add,sub,multi
+
+# branch
+tree
